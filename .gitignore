@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+*.csv
+Udacity_*
+Data_Dictionary.md
+AZDIAS*
+CUSTOMERS*
+*.html
